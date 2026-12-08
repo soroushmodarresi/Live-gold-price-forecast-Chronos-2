@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+gold_forecast_log.csv
+*.csv
